@@ -5,4 +5,8 @@
     <string name="your_lucky_number_is">Your lucky number is:</string>
     <string name="number">10</string>
     <string name="share_your_lucky_number">Share your lucky number</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="welcome_to_lucky_number">Welcome to Lucky Number</string>
+    <string name="wish_me_luck">Wish me luck</string>
+    <string name="dices">dices</string>
 </resources>
