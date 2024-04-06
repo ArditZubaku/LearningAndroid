@@ -43,9 +43,7 @@ public class LuckyNumberSecondActivity extends AppCompatActivity {
     luckyNumber.setText(String.valueOf(randomNumber));
 
     shareButton.setOnClickListener(
-        v -> {
-          shareData(username, randomNumber);
-        });
+        v -> shareData(username, randomNumber));
   }
 
   int generateRandomNumber() {
