@@ -2,4 +2,7 @@
     <string name="app_name">LearningAndroid</string>
     <string name="lucky_number">Lucky Number</string>
     <string name="open_google_or_youtube">Open Google or Youtube</string>
+    <string name="your_lucky_number_is">Your lucky number is:</string>
+    <string name="number">10</string>
+    <string name="share_your_lucky_number">Share your lucky number</string>
 </resources>
