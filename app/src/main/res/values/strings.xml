@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LearningAndroid</string>
+    <string name="lucky_number">Lucky Number</string>
+    <string name="open_google_or_youtube">Open Google or Youtube</string>
+</resources>
