@@ -10,4 +10,6 @@
     <string name="wish_me_luck">Wish me luck</string>
     <string name="dices">dices</string>
     <string name="rounded_button">Rounded button</string>
+    <string name="search">Search</string>
+    <string name="home">Home</string>
 </resources>

@@ -3,8 +3,12 @@ package com.example.learningandroid;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
 import android.widget.Button;
+import android.widget.Toast;
 
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.luckynumber.LuckyNumber;
@@ -21,6 +25,28 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToLuckyNumber = findViewById(R.id.goToLuckyNumber);
     goToLuckyNumber.setOnClickListener(v -> goToLuckyNumber());
+  }
+
+  @Override
+  public boolean onCreateOptionsMenu(Menu menu) {
+    // Inflate converts a xml file into a view object
+    getMenuInflater().inflate(R.menu.my_menu, menu);
+    return true;
+  }
+
+  // Adding functionality to the menu items
+  @Override
+  public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+    int itemId = item.getItemId();
+
+    if (itemId == R.id.action_home) {
+      Toast.makeText(getApplicationContext(), "You selected action home", Toast.LENGTH_SHORT)
+          .show();
+    } else if (itemId == R.id.action_search) {
+      Toast.makeText(getApplicationContext(), "You selected action search", Toast.LENGTH_SHORT)
+          .show();
+    }
+    return true;
   }
 
   void openWebPage() {
