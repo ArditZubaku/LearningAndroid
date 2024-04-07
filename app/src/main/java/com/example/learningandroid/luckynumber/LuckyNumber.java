@@ -24,6 +24,10 @@ public class LuckyNumber extends AppCompatActivity {
     super.onCreate(savedInstanceState);
     EdgeToEdge.enable(this);
     setContentView(R.layout.activity_lucky_number);
+    // Hide the toolbar
+    if (getSupportActionBar() != null) {
+      getSupportActionBar().hide();
+    }
     ViewCompat.setOnApplyWindowInsetsListener(
         findViewById(R.id.main),
         (v, insets) -> {

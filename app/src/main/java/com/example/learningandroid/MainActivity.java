@@ -11,6 +11,7 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.learningandroid.checkbox.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 
 public class MainActivity extends AppCompatActivity {
@@ -25,6 +26,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToLuckyNumber = findViewById(R.id.goToLuckyNumber);
     goToLuckyNumber.setOnClickListener(v -> goToLuckyNumber());
+
+    Button goToCheckBox = findViewById(R.id.goToCheckBox);
+    goToCheckBox.setOnClickListener(v -> goToCheckBox());
   }
 
   @Override
@@ -61,5 +65,9 @@ public class MainActivity extends AppCompatActivity {
 
   void goToLuckyNumber() {
     startActivity(new Intent(this, LuckyNumber.class));
+  }
+
+  void goToCheckBox() {
+    startActivity(new Intent(this, CheckBox.class));
   }
 }

@@ -30,13 +30,13 @@
         app:layout_constraintTop_toBottomOf="@+id/openWebsite" />
 
     <Button
-        android:id="@+id/roundedButton"
+        android:id="@+id/goToCheckBox"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:background="@drawable/rounded_button"
         android:fontFamily="@font/jetbrainsmono_bold"
-        android:text="@string/rounded_button"
+        android:text="@string/checkbox"
         android:textStyle="italic"
         app:backgroundTint="@null"
         app:layout_constraintEnd_toEndOf="parent"

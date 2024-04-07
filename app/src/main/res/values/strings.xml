@@ -12,4 +12,6 @@
     <string name="rounded_button">Rounded button</string>
     <string name="search">Search</string>
     <string name="home">Home</string>
+    <string name="pizza">Pizza</string>
+    <string name="checkbox">CheckBox</string>
 </resources>
