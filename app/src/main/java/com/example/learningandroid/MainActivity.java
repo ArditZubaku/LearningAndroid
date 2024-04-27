@@ -14,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.RadioButton;
+import com.example.learningandroid.widgets.SpinnerDropdown;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -33,6 +34,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToRadioButton = findViewById(R.id.goToRadioButton);
     goToRadioButton.setOnClickListener(v -> goToRadioButton());
+
+    Button goToSpinnerDropdown = findViewById(R.id.goToSpinnerDropDown);
+    goToSpinnerDropdown.setOnClickListener(v -> goToSpinnerDropdown());
   }
 
   @Override
@@ -77,5 +81,9 @@ public class MainActivity extends AppCompatActivity {
 
   private void goToRadioButton() {
     startActivity(new Intent(this, RadioButton.class));
+  }
+
+  private void goToSpinnerDropdown() {
+    startActivity(new Intent(this, SpinnerDropdown.class));
   }
 }

@@ -17,4 +17,5 @@
     <string name="radio_button_1">Radio Button 1</string>
     <string name="radio_button_2">Radio Button 2</string>
     <string name="radiobutton">RadioButton</string>
+    <string name="spinnerdropdown">SpinnerDropDown</string>
 </resources>
