@@ -21,4 +21,6 @@
     <string name="timepicker">TimePicker</string>
     <string name="selected_date">Selected Date</string>
     <string name="datepicker">DatePicker</string>
+    <string name="test">Test</string>
+    <string name="progressbar">ProgressBar</string>
 </resources>

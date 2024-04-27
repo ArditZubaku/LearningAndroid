@@ -14,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.DatePicker;
+import com.example.learningandroid.widgets.ProgressBar;
 import com.example.learningandroid.widgets.RadioButton;
 import com.example.learningandroid.widgets.SpinnerDropdown;
 import com.example.learningandroid.widgets.TimePicker;
@@ -45,6 +46,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToDatePicker = findViewById(R.id.goToDatePicker);
     goToDatePicker.setOnClickListener(v -> goToDatePicker());
+
+    Button goToProgressBar = findViewById(R.id.goToProgressBar);
+    goToProgressBar.setOnClickListener(v -> goToProgressBar());
   }
 
   @Override
@@ -101,5 +105,9 @@ public class MainActivity extends AppCompatActivity {
 
   private void goToDatePicker() {
     startActivity(new Intent(this, DatePicker.class));
+  }
+
+  private void goToProgressBar() {
+    startActivity(new Intent(this, ProgressBar.class));
   }
 }
