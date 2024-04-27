@@ -11,6 +11,7 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.DatePicker;
@@ -49,6 +50,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToProgressBar = findViewById(R.id.goToProgressBar);
     goToProgressBar.setOnClickListener(v -> goToProgressBar());
+
+    Button goToFrenchTeacherApp = findViewById(R.id.goToFrenchTeacherApp);
+    goToFrenchTeacherApp.setOnClickListener(v -> goToFrenchTeacherApp());
   }
 
   @Override
@@ -109,5 +113,9 @@ public class MainActivity extends AppCompatActivity {
 
   private void goToProgressBar() {
     startActivity(new Intent(this, ProgressBar.class));
+  }
+
+  private void goToFrenchTeacherApp() {
+    startActivity(new Intent(this, FrenchTeacherApp.class));
   }
 }
