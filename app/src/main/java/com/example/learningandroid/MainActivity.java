@@ -11,6 +11,7 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
@@ -31,28 +32,33 @@ public class MainActivity extends AppCompatActivity {
     button2.setOnClickListener(v -> openWebPage());
 
     Button goToLuckyNumber = findViewById(R.id.goToLuckyNumber);
-    goToLuckyNumber.setOnClickListener(v -> goToLuckyNumber());
+    goToLuckyNumber.setOnClickListener(v -> startActivity(new Intent(this, LuckyNumber.class)));
 
     Button goToCheckBox = findViewById(R.id.goToCheckBox);
-    goToCheckBox.setOnClickListener(v -> goToCheckBox());
+    goToCheckBox.setOnClickListener(v -> startActivity(new Intent(this, CheckBox.class)));
 
     Button goToRadioButton = findViewById(R.id.goToRadioButton);
-    goToRadioButton.setOnClickListener(v -> goToRadioButton());
+    goToRadioButton.setOnClickListener(v -> startActivity(new Intent(this, RadioButton.class)));
 
     Button goToSpinnerDropdown = findViewById(R.id.goToSpinnerDropDown);
-    goToSpinnerDropdown.setOnClickListener(v -> goToSpinnerDropdown());
+    goToSpinnerDropdown.setOnClickListener(
+        v -> startActivity(new Intent(this, SpinnerDropdown.class)));
 
     Button goToTimePicker = findViewById(R.id.goToTimePicker);
-    goToTimePicker.setOnClickListener(v -> goToTimePicker());
+    goToTimePicker.setOnClickListener(v -> startActivity(new Intent(this, TimePicker.class)));
 
     Button goToDatePicker = findViewById(R.id.goToDatePicker);
-    goToDatePicker.setOnClickListener(v -> goToDatePicker());
+    goToDatePicker.setOnClickListener(v -> startActivity(new Intent(this, DatePicker.class)));
 
     Button goToProgressBar = findViewById(R.id.goToProgressBar);
-    goToProgressBar.setOnClickListener(v -> goToProgressBar());
+    goToProgressBar.setOnClickListener(v -> startActivity(new Intent(this, ProgressBar.class)));
 
     Button goToFrenchTeacherApp = findViewById(R.id.goToFrenchTeacherApp);
-    goToFrenchTeacherApp.setOnClickListener(v -> goToFrenchTeacherApp());
+    goToFrenchTeacherApp.setOnClickListener(
+        v -> startActivity(new Intent(this, FrenchTeacherApp.class)));
+
+    Button goToAdapters = findViewById(R.id.goToAdapters);
+    goToAdapters.setOnClickListener(v -> startActivity(new Intent(this, Adapters.class)));
   }
 
   @Override
@@ -85,37 +91,5 @@ public class MainActivity extends AppCompatActivity {
 
     startActivity(intent);
     //    startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.youtube.com")));
-  }
-
-  void goToLuckyNumber() {
-    startActivity(new Intent(this, LuckyNumber.class));
-  }
-
-  void goToCheckBox() {
-    startActivity(new Intent(this, CheckBox.class));
-  }
-
-  private void goToRadioButton() {
-    startActivity(new Intent(this, RadioButton.class));
-  }
-
-  private void goToSpinnerDropdown() {
-    startActivity(new Intent(this, SpinnerDropdown.class));
-  }
-
-  private void goToTimePicker() {
-    startActivity(new Intent(this, TimePicker.class));
-  }
-
-  private void goToDatePicker() {
-    startActivity(new Intent(this, DatePicker.class));
-  }
-
-  private void goToProgressBar() {
-    startActivity(new Intent(this, ProgressBar.class));
-  }
-
-  private void goToFrenchTeacherApp() {
-    startActivity(new Intent(this, FrenchTeacherApp.class));
   }
 }
