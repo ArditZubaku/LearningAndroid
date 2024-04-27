@@ -30,6 +30,15 @@
         app:layout_constraintTop_toBottomOf="@+id/openWebsite" />
 
     <Button
+        android:id="@+id/goToTimePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:text="@string/timepicker"
+        app:layout_constraintStart_toStartOf="@+id/goToSpinnerDropDown"
+        app:layout_constraintTop_toBottomOf="@+id/goToSpinnerDropDown" />
+
+    <Button
         android:id="@+id/goToSpinnerDropDown"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

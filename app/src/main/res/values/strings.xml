@@ -18,4 +18,5 @@
     <string name="radio_button_2">Radio Button 2</string>
     <string name="radiobutton">RadioButton</string>
     <string name="spinnerdropdown">SpinnerDropDown</string>
+    <string name="timepicker">TimePicker</string>
 </resources>

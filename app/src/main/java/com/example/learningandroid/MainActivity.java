@@ -15,6 +15,7 @@ import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.RadioButton;
 import com.example.learningandroid.widgets.SpinnerDropdown;
+import com.example.learningandroid.widgets.TimePicker;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -37,6 +38,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToSpinnerDropdown = findViewById(R.id.goToSpinnerDropDown);
     goToSpinnerDropdown.setOnClickListener(v -> goToSpinnerDropdown());
+
+    Button goToTimePicker = findViewById(R.id.goToTimePicker);
+    goToTimePicker.setOnClickListener(v -> goToTimePicker());
   }
 
   @Override
@@ -85,5 +89,9 @@ public class MainActivity extends AppCompatActivity {
 
   private void goToSpinnerDropdown() {
     startActivity(new Intent(this, SpinnerDropdown.class));
+  }
+
+  private void goToTimePicker() {
+    startActivity(new Intent(this, TimePicker.class));
   }
 }
