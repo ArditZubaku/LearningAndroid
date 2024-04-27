@@ -11,8 +11,9 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.example.learningandroid.checkbox.CheckBox;
+import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
+import com.example.learningandroid.widgets.RadioButton;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -29,6 +30,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToCheckBox = findViewById(R.id.goToCheckBox);
     goToCheckBox.setOnClickListener(v -> goToCheckBox());
+
+    Button goToRadioButton = findViewById(R.id.goToRadioButton);
+    goToRadioButton.setOnClickListener(v -> goToRadioButton());
   }
 
   @Override
@@ -69,5 +73,9 @@ public class MainActivity extends AppCompatActivity {
 
   void goToCheckBox() {
     startActivity(new Intent(this, CheckBox.class));
+  }
+
+  private void goToRadioButton() {
+    startActivity(new Intent(this, RadioButton.class));
   }
 }

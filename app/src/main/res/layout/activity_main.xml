@@ -22,10 +22,10 @@
         android:id="@+id/goToLuckyNumber"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="44dp"
+        android:layout_marginTop="16dp"
         android:text="@string/lucky_number"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/openWebsite" />
 
@@ -41,8 +41,16 @@
         app:backgroundTint="@null"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/goToLuckyNumber"
+        app:layout_constraintTop_toBottomOf="@+id/goToLuckyNumber" />
 
-        />
+    <Button
+        android:id="@+id/goToRadioButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="15dp"
+        android:text="@string/radiobutton"
+        app:layout_constraintStart_toStartOf="@+id/goToCheckBox"
+        app:layout_constraintTop_toBottomOf="@+id/goToCheckBox" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,4 +1,4 @@
-package com.example.learningandroid.checkbox;
+package com.example.learningandroid.widgets;
 
 import android.os.Bundle;
 import android.widget.Toast;
