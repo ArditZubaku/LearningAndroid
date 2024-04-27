@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
+import com.example.learningandroid.widgets.DatePicker;
 import com.example.learningandroid.widgets.RadioButton;
 import com.example.learningandroid.widgets.SpinnerDropdown;
 import com.example.learningandroid.widgets.TimePicker;
@@ -41,6 +42,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToTimePicker = findViewById(R.id.goToTimePicker);
     goToTimePicker.setOnClickListener(v -> goToTimePicker());
+
+    Button goToDatePicker = findViewById(R.id.goToDatePicker);
+    goToDatePicker.setOnClickListener(v -> goToDatePicker());
   }
 
   @Override
@@ -93,5 +97,9 @@ public class MainActivity extends AppCompatActivity {
 
   private void goToTimePicker() {
     startActivity(new Intent(this, TimePicker.class));
+  }
+
+  private void goToDatePicker() {
+    startActivity(new Intent(this, DatePicker.class));
   }
 }
