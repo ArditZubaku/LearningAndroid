@@ -11,10 +11,8 @@
         android:id="@+id/openWebsite"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="28dp"
+        android:layout_marginTop="2dp"
         android:text="@string/open_google_or_youtube"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.497"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -22,18 +20,14 @@
         android:id="@+id/goToLuckyNumber"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
         android:text="@string/lucky_number"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/openWebsite"
         app:layout_constraintTop_toBottomOf="@+id/openWebsite" />
 
     <Button
         android:id="@+id/goToTimePicker"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="18dp"
         android:text="@string/timepicker"
         app:layout_constraintStart_toStartOf="@+id/goToSpinnerDropDown"
         app:layout_constraintTop_toBottomOf="@+id/goToSpinnerDropDown" />
@@ -42,31 +36,26 @@
         android:id="@+id/goToSpinnerDropDown"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="18dp"
         android:text="@string/spinnerdropdown"
-        app:layout_constraintStart_toStartOf="@+id/goToCheckBox"
+        app:layout_constraintStart_toStartOf="@+id/goToRadioButton"
         app:layout_constraintTop_toBottomOf="@+id/goToRadioButton" />
 
     <Button
         android:id="@+id/goToCheckBox"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
         android:background="@drawable/rounded_button"
         android:fontFamily="@font/jetbrainsmono_bold"
         android:text="@string/checkbox"
         android:textStyle="italic"
         app:backgroundTint="@null"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToLuckyNumber"
         app:layout_constraintTop_toBottomOf="@+id/goToLuckyNumber" />
 
     <Button
         android:id="@+id/goToRadioButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="36dp"
-        android:layout_marginTop="15dp"
         android:text="@string/radiobutton"
         app:layout_constraintStart_toStartOf="@+id/goToCheckBox"
         app:layout_constraintTop_toBottomOf="@+id/goToCheckBox" />
@@ -76,9 +65,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/datepicker"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToTimePicker"
         app:layout_constraintTop_toBottomOf="@+id/goToTimePicker" />
 
     <Button
@@ -86,9 +73,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/progressbar"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToDatePicker"
         app:layout_constraintTop_toBottomOf="@+id/goToDatePicker" />
 
     <Button
@@ -96,9 +81,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/french_teacher_app"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToProgressBar"
         app:layout_constraintTop_toBottomOf="@+id/goToProgressBar" />
 
     <Button
@@ -106,9 +89,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/adapters"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToFrenchTeacherApp"
         app:layout_constraintTop_toBottomOf="@+id/goToFrenchTeacherApp" />
 
     <Button
@@ -116,9 +97,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/planets_app"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToAdapters"
         app:layout_constraintTop_toBottomOf="@+id/goToAdapters" />
 
     <Button
@@ -126,9 +105,15 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/volume_calculator"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.498"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/goToPlanetsApp"
         app:layout_constraintTop_toBottomOf="@+id/goToPlanetsApp" />
+
+    <Button
+        android:id="@+id/goToGroceryApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/grocery_app"
+        app:layout_constraintStart_toStartOf="@+id/goToVolumeCalculatorApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToVolumeCalculatorApp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

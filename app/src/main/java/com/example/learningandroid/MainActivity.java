@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
+import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
@@ -66,7 +67,11 @@ public class MainActivity extends AppCompatActivity {
     goToPlanetsApp.setOnClickListener(v -> startActivity(new Intent(this, PlanetsApp.class)));
 
     Button goToVolumeCalculatorApp = findViewById(R.id.goToVolumeCalculatorApp);
-    goToVolumeCalculatorApp.setOnClickListener(v -> startActivity(new Intent(this, VolumeCalculatorApp.class)));
+    goToVolumeCalculatorApp.setOnClickListener(
+        v -> startActivity(new Intent(this, VolumeCalculatorApp.class)));
+
+    Button goToGroceryApp = findViewById(R.id.goToGroceryApp);
+    goToGroceryApp.setOnClickListener(v -> startActivity(new Intent(this, GroceryApp.class)));
   }
 
   @Override
