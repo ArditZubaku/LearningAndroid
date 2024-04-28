@@ -14,6 +14,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.planets.PlanetsApp;
+import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.DatePicker;
@@ -63,6 +64,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToPlanetsApp = findViewById(R.id.goToPlanetsApp);
     goToPlanetsApp.setOnClickListener(v -> startActivity(new Intent(this, PlanetsApp.class)));
+
+    Button goToVolumeCalculatorApp = findViewById(R.id.goToVolumeCalculatorApp);
+    goToVolumeCalculatorApp.setOnClickListener(v -> startActivity(new Intent(this, VolumeCalculatorApp.class)));
   }
 
   @Override

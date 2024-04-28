@@ -34,4 +34,9 @@
     <string name="planet_image">Planet image</string>
     <string name="description">Description</string>
     <string name="planets_app">Planets App</string>
+    <string name="image">Image</string>
+    <string name="volume_calculator">Volume Calculator</string>
+    <string name="sphere_volume_calculator">Sphere Volume Calculator</string>
+    <string name="radius">Radius</string>
+    <string name="result">Result</string>
 </resources>

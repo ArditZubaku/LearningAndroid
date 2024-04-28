@@ -13,6 +13,12 @@
         android:theme="@style/Theme.LearningAndroid"
         tools:targetApi="31">
         <activity
+            android:name=".volumecalculator.Sphere"
+            android:exported="false" />
+        <activity
+            android:name=".volumecalculator.VolumeCalculatorApp"
+            android:exported="false" />
+        <activity
             android:name=".planets.PlanetsApp"
             android:exported="false" />
         <activity
