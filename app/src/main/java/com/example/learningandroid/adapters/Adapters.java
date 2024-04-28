@@ -39,6 +39,9 @@ public class Adapters extends AppCompatActivity {
     ArrayAdapter<String> adapter =
         new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, data);
 
+    MyCustomAdapter customAdapter = new MyCustomAdapter(this, data);
+
     listView.setAdapter(adapter);
+    listView.setAdapter(customAdapter);
   }
 }
