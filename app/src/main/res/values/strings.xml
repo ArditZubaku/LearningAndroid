@@ -45,4 +45,9 @@
     <string name="start_service">Start Service</string>
     <string name="stop_service">Stop Service</string>
     <string name="services_app">Services App</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="second_fragment">Second Fragment</string>
+    <string name="say_bye">Say bye!</string>
+    <string name="fragment_app">Fragment App</string>
+    <string name="display_fragment_1">Display Fragment 1</string>
 </resources>
