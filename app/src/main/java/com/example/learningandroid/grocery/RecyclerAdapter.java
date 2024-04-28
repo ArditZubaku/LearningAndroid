@@ -16,7 +16,7 @@ import java.util.List;
 public class RecyclerAdapter extends RecyclerView.Adapter<RecyclerAdapter.ViewHolder> {
 
   private final List<Item> items;
-  public static ItemClickListener clickListener;
+  private static ItemClickListener clickListener;
 
   public void setClickListener(ItemClickListener itemClickListener) {
     clickListener = itemClickListener;

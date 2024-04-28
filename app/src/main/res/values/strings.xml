@@ -41,4 +41,5 @@
     <string name="result">Result</string>
     <string name="title">Title</string>
     <string name="grocery_app">Grocery App</string>
+    <string name="sports_app">Sports App</string>
 </resources>

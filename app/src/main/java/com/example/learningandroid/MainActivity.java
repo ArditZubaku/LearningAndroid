@@ -15,6 +15,7 @@ import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.planets.PlanetsApp;
+import com.example.learningandroid.sports.SportsApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
@@ -72,6 +73,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToGroceryApp = findViewById(R.id.goToGroceryApp);
     goToGroceryApp.setOnClickListener(v -> startActivity(new Intent(this, GroceryApp.class)));
+
+    Button goToSportsApp = findViewById(R.id.goToSportsApp);
+    goToSportsApp.setOnClickListener(v -> startActivity(new Intent(this, SportsApp.class)));
   }
 
   @Override

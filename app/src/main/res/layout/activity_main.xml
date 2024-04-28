@@ -116,4 +116,12 @@
         app:layout_constraintStart_toStartOf="@+id/goToVolumeCalculatorApp"
         app:layout_constraintTop_toBottomOf="@+id/goToVolumeCalculatorApp" />
 
+    <Button
+        android:id="@+id/goToSportsApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sports_app"
+        app:layout_constraintStart_toStartOf="@+id/goToGroceryApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToGroceryApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
