@@ -15,6 +15,7 @@ import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.planets.PlanetsApp;
+import com.example.learningandroid.services.ServicesApp;
 import com.example.learningandroid.sports.SportsApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
@@ -31,6 +32,11 @@ public class MainActivity extends AppCompatActivity {
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_main);
+
+    // Hide the toolbar
+    if (getSupportActionBar() != null) {
+      getSupportActionBar().hide();
+    }
 
     Button button2 = findViewById(R.id.openWebsite);
     button2.setOnClickListener(v -> openWebPage());
@@ -76,6 +82,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToSportsApp = findViewById(R.id.goToSportsApp);
     goToSportsApp.setOnClickListener(v -> startActivity(new Intent(this, SportsApp.class)));
+
+    Button goToServicesApp = findViewById(R.id.goToServicesApp);
+    goToServicesApp.setOnClickListener(v -> startActivity(new Intent(this, ServicesApp.class)));
   }
 
   @Override

@@ -42,4 +42,7 @@
     <string name="title">Title</string>
     <string name="grocery_app">Grocery App</string>
     <string name="sports_app">Sports App</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="services_app">Services App</string>
 </resources>

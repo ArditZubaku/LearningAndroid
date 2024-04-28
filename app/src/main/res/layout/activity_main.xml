@@ -124,4 +124,12 @@
         app:layout_constraintStart_toStartOf="@+id/goToGroceryApp"
         app:layout_constraintTop_toBottomOf="@+id/goToGroceryApp" />
 
+    <Button
+        android:id="@+id/goToServicesApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/services_app"
+        app:layout_constraintStart_toStartOf="@+id/goToSportsApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToSportsApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
