@@ -30,4 +30,8 @@
     <string name="yellow">Yellow</string>
     <string name="red">Red</string>
     <string name="adapters">Adapters</string>
+    <string name="planet_name">Planet Name</string>
+    <string name="planet_image">Planet image</string>
+    <string name="description">Description</string>
+    <string name="planets_app">Planets App</string>
 </resources>
