@@ -3,4 +3,6 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="blue_sky">#03A9F4</color>
+    <color name="red">#FF1100</color>
+    <color name="green">#008D06</color>
 </resources>

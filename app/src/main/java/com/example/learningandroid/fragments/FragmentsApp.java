@@ -20,6 +20,12 @@ public class FragmentsApp extends AppCompatActivity {
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     EdgeToEdge.enable(this);
+
+    // Hide the toolbar
+    if (getSupportActionBar() != null) {
+      getSupportActionBar().hide();
+    }
+
     setContentView(R.layout.activity_fragments_app);
     ViewCompat.setOnApplyWindowInsetsListener(
         findViewById(R.id.main),

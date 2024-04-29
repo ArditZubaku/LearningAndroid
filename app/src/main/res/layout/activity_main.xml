@@ -132,4 +132,30 @@
         app:layout_constraintStart_toStartOf="@+id/goToSportsApp"
         app:layout_constraintTop_toBottomOf="@+id/goToSportsApp" />
 
+    <Button
+        android:id="@+id/goToBroadcastApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="2dp"
+        android:text="@string/broadcast_app"
+        app:layout_constraintStart_toEndOf="@+id/openWebsite"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/goToFragmentsApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fragment_app"
+        app:layout_constraintStart_toStartOf="@+id/goToBroadcastApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToBroadcastApp" />
+
+    <Button
+        android:id="@+id/goToViewPagerApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/viewpager_app"
+        app:layout_constraintStart_toStartOf="@+id/goToFragmentsApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToFragmentsApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -50,4 +50,9 @@
     <string name="say_bye">Say bye!</string>
     <string name="fragment_app">Fragment App</string>
     <string name="display_fragment_1">Display Fragment 1</string>
+    <string name="fragment_1">Fragment 1</string>
+    <string name="fragment_2">Fragment 2</string>
+    <string name="fragment_3">Fragment 3</string>
+    <string name="broadcast_app">Broadcast App</string>
+    <string name="viewpager_app">ViewPager App</string>
 </resources>

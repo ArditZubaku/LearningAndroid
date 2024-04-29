@@ -12,11 +12,14 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.adapters.Adapters;
+import com.example.learningandroid.broadcast.BroadcastApp;
+import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.services.ServicesApp;
 import com.example.learningandroid.sports.SportsApp;
+import com.example.learningandroid.viewpager.ViewPagerApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
 import com.example.learningandroid.luckynumber.LuckyNumber;
@@ -85,6 +88,15 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToServicesApp = findViewById(R.id.goToServicesApp);
     goToServicesApp.setOnClickListener(v -> startActivity(new Intent(this, ServicesApp.class)));
+
+    Button goToBroadcastApp = findViewById(R.id.goToBroadcastApp);
+    goToBroadcastApp.setOnClickListener(v -> startActivity(new Intent(this, BroadcastApp.class)));
+
+    Button goToFragmentsApp = findViewById(R.id.goToFragmentsApp);
+    goToFragmentsApp.setOnClickListener(v -> startActivity(new Intent(this, FragmentsApp.class)));
+
+    Button goToViewPagerApp = findViewById(R.id.goToViewPagerApp);
+    goToViewPagerApp.setOnClickListener(v -> startActivity(new Intent(this, ViewPagerApp.class)));
   }
 
   @Override
