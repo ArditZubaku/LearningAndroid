@@ -18,6 +18,7 @@ import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.planets.PlanetsApp;
+import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
 import com.example.learningandroid.services.ServicesApp;
 import com.example.learningandroid.sports.SportsApp;
 import com.example.learningandroid.viewpager.ViewPagerApp;
@@ -102,6 +103,10 @@ public class MainActivity extends AppCompatActivity {
     Button goToDataBindingApp = findViewById(R.id.goToDataBindingApp);
     goToDataBindingApp.setOnClickListener(
         v -> startActivity(new Intent(this, DataBindingApp.class)));
+
+    Button goToQuadraticEquationApp = findViewById(R.id.goToQuadraticEquationApp);
+    goToQuadraticEquationApp.setOnClickListener(
+        v -> startActivity(new Intent(this, QuadraticEquationApp.class)));
   }
 
   @Override

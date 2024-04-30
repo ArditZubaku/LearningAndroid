@@ -57,4 +57,9 @@
     <string name="viewpager_app">ViewPager App</string>
     <string name="databinding_app">DataBinding App</string>
     <string name="click_me">Click me!</string>
+    <string name="enter_a">Enter a</string>
+    <string name="enter_b">Enter b</string>
+    <string name="enter_c">Enter c</string>
+    <string name="calculate">Calculate</string>
+    <string name="quadratic_equation_app">Quadratic Equation App</string>
 </resources>

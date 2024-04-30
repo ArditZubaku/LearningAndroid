@@ -166,4 +166,12 @@
         app:layout_constraintStart_toStartOf="@+id/goToViewPagerApp"
         app:layout_constraintTop_toBottomOf="@+id/goToViewPagerApp" />
 
+    <Button
+        android:id="@+id/goToQuadraticEquationApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/quadratic_equation_app"
+        app:layout_constraintStart_toStartOf="@+id/goToDataBindingApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToDataBindingApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
