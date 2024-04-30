@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.broadcast.BroadcastApp;
+import com.example.learningandroid.databinding.DataBindingApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
@@ -97,6 +98,10 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToViewPagerApp = findViewById(R.id.goToViewPagerApp);
     goToViewPagerApp.setOnClickListener(v -> startActivity(new Intent(this, ViewPagerApp.class)));
+
+    Button goToDataBindingApp = findViewById(R.id.goToDataBindingApp);
+    goToDataBindingApp.setOnClickListener(
+        v -> startActivity(new Intent(this, DataBindingApp.class)));
   }
 
   @Override

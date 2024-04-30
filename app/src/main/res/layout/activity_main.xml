@@ -158,4 +158,12 @@
         app:layout_constraintStart_toStartOf="@+id/goToFragmentsApp"
         app:layout_constraintTop_toBottomOf="@+id/goToFragmentsApp" />
 
+    <Button
+        android:id="@+id/goToDataBindingApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/databinding_app"
+        app:layout_constraintStart_toStartOf="@+id/goToViewPagerApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToViewPagerApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

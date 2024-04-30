@@ -10,6 +10,8 @@ import androidx.core.view.WindowInsetsCompat;
 import androidx.viewpager2.widget.ViewPager2;
 
 import com.example.learningandroid.R;
+import com.google.android.material.tabs.TabLayout;
+import com.google.android.material.tabs.TabLayoutMediator;
 
 public class ViewPagerApp extends AppCompatActivity {
 
@@ -36,5 +38,9 @@ public class ViewPagerApp extends AppCompatActivity {
 
     viewPager2.setAdapter(adapter);
     viewPager2.setOrientation(ViewPager2.ORIENTATION_HORIZONTAL);
+
+    TabLayout tabLayout = findViewById(R.id.tabLayout);
+    new TabLayoutMediator(tabLayout, viewPager2, (tab, position) -> tab.setText("Tab " + (position + 1)))
+        .attach();
   }
 }
