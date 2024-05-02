@@ -13,6 +13,9 @@
         android:theme="@style/Theme.LearningAndroid"
         tools:targetApi="31">
         <activity
+            android:name=".viewmodel.ViewModelApp"
+            android:exported="false" />
+        <activity
             android:name=".quadraticequation.QuadraticEquationApp"
             android:exported="false" />
         <activity

@@ -21,6 +21,7 @@ import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
 import com.example.learningandroid.services.ServicesApp;
 import com.example.learningandroid.sports.SportsApp;
+import com.example.learningandroid.viewmodel.ViewModelApp;
 import com.example.learningandroid.viewpager.ViewPagerApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
@@ -107,6 +108,10 @@ public class MainActivity extends AppCompatActivity {
     Button goToQuadraticEquationApp = findViewById(R.id.goToQuadraticEquationApp);
     goToQuadraticEquationApp.setOnClickListener(
         v -> startActivity(new Intent(this, QuadraticEquationApp.class)));
+
+    Button goToViewModelApp = findViewById(R.id.goToViewModelApp);
+    goToViewModelApp.setOnClickListener(
+        v -> startActivity(new Intent(this, ViewModelApp.class)));
   }
 
   @Override

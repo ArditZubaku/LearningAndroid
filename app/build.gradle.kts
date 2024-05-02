@@ -34,6 +34,18 @@ android {
 
 dependencies {
 
+    val lifecycleVersion = "2.6.2"
+    //noinspection GradleDependency,UseTomlInstead
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion")
+
+    val roomVersion = "2.6.1"
+
+    //noinspection UseTomlInstead
+    implementation("androidx.room:room-runtime:$roomVersion")
+    //noinspection UseTomlInstead
+    annotationProcessor("androidx.room:room-compiler:$roomVersion")
+
+
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)

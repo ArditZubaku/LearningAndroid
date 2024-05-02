@@ -62,4 +62,7 @@
     <string name="enter_c">Enter c</string>
     <string name="calculate">Calculate</string>
     <string name="quadratic_equation_app">Quadratic Equation App</string>
+    <string name="_0">0</string>
+    <string name="increment">Increment</string>
+    <string name="viewmodel_app">ViewModel App</string>
 </resources>
