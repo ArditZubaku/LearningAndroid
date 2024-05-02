@@ -65,4 +65,9 @@
     <string name="_0">0</string>
     <string name="increment">Increment</string>
     <string name="viewmodel_app">ViewModel App</string>
+    <string name="fab">FAB</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="contacts_manager_app">Contacts Manager App</string>
+    <string name="save">Save</string>
 </resources>

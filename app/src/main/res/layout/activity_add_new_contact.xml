@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="contact"
+            type="com.example.learningandroid.contactsmanager.Contact" />
+
+        <variable
+            name="clickHandler"
+            type="com.example.learningandroid.contactsmanager.ContactClickHandlers" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".contactsmanager.AddNewContactActivity">
+
+        <EditText
+            android:id="@+id/contactName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="55dp"
+            android:layout_marginTop="216dp"
+            android:layout_marginEnd="55dp"
+            android:autofillHints="name"
+            android:inputType="text"
+            android:text="@={contact.name}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="LabelFor" />
+
+        <EditText
+            android:id="@+id/contactEmail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="55dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="55dp"
+            android:autofillHints="email"
+            android:inputType="textEmailAddress"
+            android:text="@={contact.email}"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/contactName"
+            tools:ignore="LabelFor" />
+
+        <Button
+            android:id="@+id/saveContact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="84dp"
+            android:onClick="@{clickHandler::onSaveButtonClicked}"
+            android:text="@string/save"
+            app:layout_constraintEnd_toEndOf="@+id/contactEmail"
+            app:layout_constraintHorizontal_bias="0.495"
+            app:layout_constraintStart_toStartOf="@+id/contactEmail"
+            app:layout_constraintTop_toBottomOf="@+id/contactEmail" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

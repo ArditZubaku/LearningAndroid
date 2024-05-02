@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.broadcast.BroadcastApp;
+import com.example.learningandroid.contactsmanager.ContactsManagerApp;
 import com.example.learningandroid.databinding.DataBindingApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
@@ -110,8 +111,11 @@ public class MainActivity extends AppCompatActivity {
         v -> startActivity(new Intent(this, QuadraticEquationApp.class)));
 
     Button goToViewModelApp = findViewById(R.id.goToViewModelApp);
-    goToViewModelApp.setOnClickListener(
-        v -> startActivity(new Intent(this, ViewModelApp.class)));
+    goToViewModelApp.setOnClickListener(v -> startActivity(new Intent(this, ViewModelApp.class)));
+
+    Button goToContactsManagerApp = findViewById(R.id.goToContactsManagerApp);
+    goToContactsManagerApp.setOnClickListener(
+        v -> startActivity(new Intent(this, ContactsManagerApp.class)));
   }
 
   @Override
