@@ -7,10 +7,8 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.Button;
 import android.widget.Toast;
-
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-
 import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.broadcast.BroadcastApp;
 import com.example.learningandroid.contactsmanager.ContactsManagerApp;
@@ -18,6 +16,8 @@ import com.example.learningandroid.databinding.DataBindingApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
+import com.example.learningandroid.luckynumber.LuckyNumber;
+import com.example.learningandroid.movie.MovieApp;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
 import com.example.learningandroid.services.ServicesApp;
@@ -26,7 +26,6 @@ import com.example.learningandroid.viewmodel.ViewModelApp;
 import com.example.learningandroid.viewpager.ViewPagerApp;
 import com.example.learningandroid.volumecalculator.VolumeCalculatorApp;
 import com.example.learningandroid.widgets.CheckBox;
-import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.widgets.DatePicker;
 import com.example.learningandroid.widgets.ProgressBar;
 import com.example.learningandroid.widgets.RadioButton;
@@ -116,6 +115,9 @@ public class MainActivity extends AppCompatActivity {
     Button goToContactsManagerApp = findViewById(R.id.goToContactsManagerApp);
     goToContactsManagerApp.setOnClickListener(
         v -> startActivity(new Intent(this, ContactsManagerApp.class)));
+
+    Button goToMovieApp = findViewById(R.id.goToMovieApp);
+    goToMovieApp.setOnClickListener(v -> startActivity(new Intent(this, MovieApp.class)));
   }
 
   @Override

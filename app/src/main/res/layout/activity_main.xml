@@ -190,4 +190,12 @@
         app:layout_constraintStart_toStartOf="@+id/goToViewModelApp"
         app:layout_constraintTop_toBottomOf="@+id/goToViewModelApp" />
 
+    <Button
+        android:id="@+id/goToMovieApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/movieapp"
+        app:layout_constraintStart_toStartOf="@+id/goToContactsManagerApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToContactsManagerApp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
