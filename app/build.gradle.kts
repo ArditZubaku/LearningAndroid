@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.androidApplication)
+    id("com.google.dagger.hilt.android")
 }
 
 android {
@@ -29,14 +30,19 @@ android {
 
     buildFeatures {
         dataBinding = true
+        viewBinding = true
     }
 }
 
 dependencies {
 
-    val lifecycleVersion = "2.6.2"
+    val lifecycleVersion = "2.7.0"
     //noinspection GradleDependency,UseTomlInstead
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion")
+    //noinspection UseTomlInstead
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion")
+    //noinspection UseTomlInstead
+    implementation ("androidx.lifecycle:lifecycle-extensions:2.2.0")
 
     val roomVersion = "2.6.1"
 
@@ -56,6 +62,23 @@ dependencies {
     //noinspection UseTomlInstead
     annotationProcessor("com.github.bumptech.glide:compiler:4.16.0")
 
+    // Paging Library
+    val pagingVersion = "3.3.0"
+    //noinspection UseTomlInstead
+    implementation("androidx.paging:paging-runtime:$pagingVersion")
+
+    // RxJava3
+    //noinspection UseTomlInstead
+    implementation("androidx.paging:paging-rxjava3:$pagingVersion")
+    //noinspection UseTomlInstead
+    implementation("com.squareup.retrofit2:adapter-rxjava3:2.11.0")
+
+    // Hilt Dagger
+    //noinspection UseTomlInstead
+    implementation("com.google.dagger:hilt-android:2.51.1")
+    //noinspection UseTomlInstead
+    annotationProcessor("com.google.dagger:hilt-compiler:2.51.1")
+
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
@@ -64,5 +87,5 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
     //noinspection UseTomlInstead
-    implementation("androidx.viewpager2:viewpager2:1.0.0")
+    implementation("androidx.viewpager2:viewpager2:1.1.0")
 }

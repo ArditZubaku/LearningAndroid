@@ -72,4 +72,6 @@
     <string name="contacts_manager_app">Contacts Manager App</string>
     <string name="save">Save</string>
     <string name="movieapp">MovieApp</string>
+    <string name="retry">Retry</string>
+    <string name="pagingapp">PagingApp</string>
 </resources>
