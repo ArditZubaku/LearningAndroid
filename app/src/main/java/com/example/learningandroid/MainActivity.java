@@ -21,6 +21,7 @@ import com.example.learningandroid.movie.MovieApp;
 import com.example.learningandroid.paging.activity.PagingAppMainActivity;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
+import com.example.learningandroid.quiz.TheQuizApp;
 import com.example.learningandroid.services.ServicesApp;
 import com.example.learningandroid.sports.SportsApp;
 import com.example.learningandroid.viewmodel.ViewModelApp;
@@ -123,6 +124,9 @@ public class MainActivity extends AppCompatActivity {
     Button goToPagingApp = findViewById(R.id.goToPagingApp);
     goToPagingApp.setOnClickListener(
         v -> startActivity(new Intent(this, PagingAppMainActivity.class)));
+
+    Button goToQuizApp = findViewById(R.id.goToQuizApp);
+    goToQuizApp.setOnClickListener(v -> startActivity(new Intent(this, TheQuizApp.class)));
   }
 
   @Override

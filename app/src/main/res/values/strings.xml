@@ -74,4 +74,12 @@
     <string name="movieapp">MovieApp</string>
     <string name="retry">Retry</string>
     <string name="pagingapp">PagingApp</string>
+    <string name="quizapp">QuizApp</string>
+    <string name="are_you_ready_for_the_challenge">Are you ready for the challenge</string>
+    <string name="next">Next</string>
+    <string name="correct">correct</string>
+    <string name="correct_answers">Correct answers:</string>
+    <string name="finish">Finish</string>
+    <string name="your_score_is">Your score is:</string>
+    <string name="go_back">Go back</string>
 </resources>
