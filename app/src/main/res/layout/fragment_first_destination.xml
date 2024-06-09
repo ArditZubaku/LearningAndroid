@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#123"
+    tools:context=".navigation.FirstDestinationFragment">
+
+    <TextView
+        android:id="@+id/firstDestinationFragmentTitle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/jetbrainsmono_bold"
+        android:gravity="center"
+        android:text="@string/first_destination_fragment"
+        android:textColor="@color/white"
+        android:textSize="32sp" />
+
+    <Button
+        android:id="@+id/firstDestinationFragmentButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="50sp"
+        android:layout_marginTop="500sp"
+        android:fontFamily="@font/jetbrainsmono_bold"
+        android:text="@string/move_to_the_second_destination_fragment"
+        android:textSize="11sp" />
+
+</FrameLayout>

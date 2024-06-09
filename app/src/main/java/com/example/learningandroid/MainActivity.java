@@ -18,6 +18,7 @@ import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.movie.MovieApp;
+import com.example.learningandroid.navigation.NavigationApp;
 import com.example.learningandroid.paging.activity.PagingAppMainActivity;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
@@ -132,6 +133,9 @@ public class MainActivity extends AppCompatActivity {
     Button goToWorkManagerApp = findViewById(R.id.goToWorkManagerApp);
     goToWorkManagerApp.setOnClickListener(
         v -> startActivity(new Intent(this, WorkManagerApp.class)));
+
+    Button goToNavigationApp = findViewById(R.id.goToNavigationApp);
+    goToNavigationApp.setOnClickListener(v -> startActivity(new Intent(this, NavigationApp.class)));
   }
 
   @Override

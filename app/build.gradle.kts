@@ -89,10 +89,20 @@ dependencies {
     //noinspection UseTomlInstead
     implementation("androidx.viewpager2:viewpager2:1.1.0")
 
+    // Work Manager
     val workVersion = "2.9.0"
 
     // (Java only)
     //noinspection UseTomlInstead
     implementation("androidx.work:work-runtime:$workVersion")
+
+    // Navigation
+    val navVersion = "2.7.7"
+
+    // Java language implementation
+    //noinspection UseTomlInstead
+    implementation("androidx.navigation:navigation-fragment:$navVersion")
+    //noinspection UseTomlInstead
+    implementation("androidx.navigation:navigation-ui:$navVersion")
 
 }
