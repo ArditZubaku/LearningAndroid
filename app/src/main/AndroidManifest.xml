@@ -18,6 +18,9 @@
         android:usesCleartextTraffic="true"
         tools:targetApi="34">
         <activity
+            android:name=".workmanager.WorkManagerApp"
+            android:exported="false" />
+        <activity
             android:name=".quiz.QuizResults"
             android:exported="false" />
         <activity

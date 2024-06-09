@@ -82,4 +82,6 @@
     <string name="finish">Finish</string>
     <string name="your_score_is">Your score is:</string>
     <string name="go_back">Go back</string>
+    <string name="workmanagerapp">WorkManagerApp</string>
+    <string name="run_the_work_manager">Run the Work Manager</string>
 </resources>

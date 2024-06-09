@@ -42,7 +42,7 @@ dependencies {
     //noinspection UseTomlInstead
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion")
     //noinspection UseTomlInstead
-    implementation ("androidx.lifecycle:lifecycle-extensions:2.2.0")
+    implementation("androidx.lifecycle:lifecycle-extensions:2.2.0")
 
     val roomVersion = "2.6.1"
 
@@ -88,4 +88,11 @@ dependencies {
     androidTestImplementation(libs.espresso.core)
     //noinspection UseTomlInstead
     implementation("androidx.viewpager2:viewpager2:1.1.0")
+
+    val workVersion = "2.9.0"
+
+    // (Java only)
+    //noinspection UseTomlInstead
+    implementation("androidx.work:work-runtime:$workVersion")
+
 }

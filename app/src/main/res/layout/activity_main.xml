@@ -214,4 +214,13 @@
         app:layout_constraintStart_toStartOf="@+id/goToPagingApp"
         app:layout_constraintTop_toBottomOf="@+id/goToPagingApp" />
 
+    <Button
+        android:id="@+id/goToWorkManagerApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/workmanagerapp"
+        app:layout_constraintStart_toStartOf="@+id/goToQuizApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToQuizApp" />
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>

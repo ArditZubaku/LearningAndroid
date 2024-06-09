@@ -33,6 +33,7 @@ import com.example.learningandroid.widgets.ProgressBar;
 import com.example.learningandroid.widgets.RadioButton;
 import com.example.learningandroid.widgets.SpinnerDropdown;
 import com.example.learningandroid.widgets.TimePicker;
+import com.example.learningandroid.workmanager.WorkManagerApp;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -127,6 +128,10 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToQuizApp = findViewById(R.id.goToQuizApp);
     goToQuizApp.setOnClickListener(v -> startActivity(new Intent(this, TheQuizApp.class)));
+
+    Button goToWorkManagerApp = findViewById(R.id.goToWorkManagerApp);
+    goToWorkManagerApp.setOnClickListener(
+        v -> startActivity(new Intent(this, WorkManagerApp.class)));
   }
 
   @Override
