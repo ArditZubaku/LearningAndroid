@@ -13,6 +13,7 @@ import com.example.learningandroid.adapters.Adapters;
 import com.example.learningandroid.broadcast.BroadcastApp;
 import com.example.learningandroid.contactsmanager.ContactsManagerApp;
 import com.example.learningandroid.databinding.DataBindingApp;
+import com.example.learningandroid.firebase.FirebaseApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
@@ -136,6 +137,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToNavigationApp = findViewById(R.id.goToNavigationApp);
     goToNavigationApp.setOnClickListener(v -> startActivity(new Intent(this, NavigationApp.class)));
+
+    Button goToFirebaseApp = findViewById(R.id.goToFirebaseApp);
+    goToFirebaseApp.setOnClickListener(v -> startActivity(new Intent(this, FirebaseApp.class)));
   }
 
   @Override

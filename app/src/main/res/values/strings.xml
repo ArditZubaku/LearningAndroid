@@ -89,4 +89,5 @@
     <string name="go_back_to_the_first_destination_fragment">Go back to the first destination fragment</string>
     <string name="second_destination_fragment">Second Destination Fragment</string>
     <string name="navigationapp">NavigationApp</string>
+    <string name="firebaseapp">FirebaseApp</string>
 </resources>

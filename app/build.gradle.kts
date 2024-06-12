@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.androidApplication)
     id("com.google.dagger.hilt.android")
+    // Firebase
+    id("com.google.gms.google-services")
 }
 
 android {
@@ -39,7 +41,7 @@ dependencies {
     val lifecycleVersion = "2.7.0"
     //noinspection GradleDependency,UseTomlInstead
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycleVersion")
-    //noinspection UseTomlInstead
+    //noinspection GradleDependency,UseTomlInstead
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:$lifecycleVersion")
     //noinspection UseTomlInstead
     implementation("androidx.lifecycle:lifecycle-extensions:2.2.0")
@@ -104,5 +106,16 @@ dependencies {
     implementation("androidx.navigation:navigation-fragment:$navVersion")
     //noinspection UseTomlInstead
     implementation("androidx.navigation:navigation-ui:$navVersion")
+
+    // Firebase
+    //noinspection UseTomlInstead
+    implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
+    //noinspection UseTomlInstead
+    implementation("com.google.firebase:firebase-analytics")
+
+    // Add the dependency for the Realtime Database library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    //noinspection UseTomlInstead
+    implementation("com.google.firebase:firebase-database")
 
 }
