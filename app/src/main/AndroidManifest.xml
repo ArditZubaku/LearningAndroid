@@ -18,6 +18,9 @@
         android:usesCleartextTraffic="true"
         tools:targetApi="34">
         <activity
+            android:name=".phonebook.PhoneBookApp"
+            android:exported="false" />
+        <activity
             android:name=".firebase.FirebaseApp"
             android:exported="false" />
         <activity

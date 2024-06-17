@@ -90,4 +90,8 @@
     <string name="second_destination_fragment">Second Destination Fragment</string>
     <string name="navigationapp">NavigationApp</string>
     <string name="firebaseapp">FirebaseApp</string>
+    <string name="username">username</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="group">Group</string>
+    <string name="phonebookapp">PhoneBookApp</string>
 </resources>

@@ -21,6 +21,7 @@ import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.movie.MovieApp;
 import com.example.learningandroid.navigation.NavigationApp;
 import com.example.learningandroid.paging.activity.PagingAppMainActivity;
+import com.example.learningandroid.phonebook.PhoneBookApp;
 import com.example.learningandroid.planets.PlanetsApp;
 import com.example.learningandroid.quadraticequation.QuadraticEquationApp;
 import com.example.learningandroid.quiz.TheQuizApp;
@@ -140,6 +141,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToFirebaseApp = findViewById(R.id.goToFirebaseApp);
     goToFirebaseApp.setOnClickListener(v -> startActivity(new Intent(this, FirebaseApp.class)));
+
+    Button goToPhoneBookApp = findViewById(R.id.goToPhoneBookApp);
+    goToPhoneBookApp.setOnClickListener(v -> startActivity(new Intent(this, PhoneBookApp.class)));
   }
 
   @Override
