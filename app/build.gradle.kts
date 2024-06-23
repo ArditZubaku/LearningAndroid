@@ -109,7 +109,7 @@ dependencies {
 
     // Firebase
     //noinspection UseTomlInstead
-    implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
+    implementation(platform("com.google.firebase:firebase-bom:33.1.1"))
     //noinspection UseTomlInstead
     implementation("com.google.firebase:firebase-analytics")
 
@@ -117,5 +117,10 @@ dependencies {
     // When using the BoM, you don't specify versions in Firebase library dependencies
     //noinspection UseTomlInstead
     implementation("com.google.firebase:firebase-database")
+
+    // Firestore
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    //noinspection UseTomlInstead
+    implementation("com.google.firebase:firebase-firestore")
 
 }

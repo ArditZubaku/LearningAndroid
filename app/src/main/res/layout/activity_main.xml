@@ -246,5 +246,13 @@
         app:layout_constraintStart_toStartOf="@+id/goToFirebaseApp"
         app:layout_constraintTop_toBottomOf="@+id/goToFirebaseApp" />
 
+    <Button
+        android:id="@+id/goToFirestoreApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/firestoreapp"
+        app:layout_constraintStart_toStartOf="@+id/goToPhoneBookApp"
+        app:layout_constraintTop_toBottomOf="@+id/goToPhoneBookApp" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

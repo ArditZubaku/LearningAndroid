@@ -14,6 +14,7 @@ import com.example.learningandroid.broadcast.BroadcastApp;
 import com.example.learningandroid.contactsmanager.ContactsManagerApp;
 import com.example.learningandroid.databinding.DataBindingApp;
 import com.example.learningandroid.firebase.FirebaseApp;
+import com.example.learningandroid.firestore.FirestoreApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
@@ -144,6 +145,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToPhoneBookApp = findViewById(R.id.goToPhoneBookApp);
     goToPhoneBookApp.setOnClickListener(v -> startActivity(new Intent(this, PhoneBookApp.class)));
+
+    Button goToFirestoreApp = findViewById(R.id.goToFirestoreApp);
+    goToFirestoreApp.setOnClickListener(v -> startActivity(new Intent(this, FirestoreApp.class)));
   }
 
   @Override

@@ -94,4 +94,17 @@
     <string name="phone_number">Phone Number</string>
     <string name="group">Group</string>
     <string name="phonebookapp">PhoneBookApp</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="save_data">Save Data</string>
+    <string name="read_data">Read Data</string>
+    <string name="update_data">Update Data</string>
+    <string name="delete_data">Delete Data</string>
+    <string name="document_added">DocumentSnapshot added with ID: %1$s</string>
+    <string name="error_adding_document">Error adding document: %1$s</string>
+    <string name="firestoreapp">FirestoreApp</string>
+    <string name="document_updated">Updated document</string>
+    <string name="error_updating_document">Error updating document: %1$s</string>
+    <string name="document_deleted">Deleted document</string>
+    <string name="error_deleting_document">Error deleting document: %1$s</string>
 </resources>
