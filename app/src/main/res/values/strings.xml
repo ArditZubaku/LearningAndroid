@@ -90,7 +90,7 @@
     <string name="second_destination_fragment">Second Destination Fragment</string>
     <string name="navigationapp">NavigationApp</string>
     <string name="firebaseapp">FirebaseApp</string>
-    <string name="username">username</string>
+    <string name="username">Username</string>
     <string name="phone_number">Phone Number</string>
     <string name="group">Group</string>
     <string name="phonebookapp">PhoneBookApp</string>
@@ -107,4 +107,20 @@
     <string name="error_updating_document">Error updating document: %1$s</string>
     <string name="document_deleted">Deleted document</string>
     <string name="error_deleting_document">Error deleting document: %1$s</string>
+    <string name="journal_app">JournalApp</string>
+    <string name="password">Password</string>
+    <string name="welcome">Welcome</string>
+    <string name="welcome_to_journal_app">Welcome to our Journal App</string>
+    <string name="login">LOGIN</string>
+    <string name="create_account">CREATE ACCOUNT</string>
+    <string name="date_created">Date Created</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="add_journal">Add Journal</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="journalappimageview">JournalAppImageView</string>
+    <string name="post_title">Post Title</string>
+    <string name="post_date">Post Date</string>
+    <string name="thoughts">Thoughts</string>
+    <string name="save_post">Save Post</string>
 </resources>

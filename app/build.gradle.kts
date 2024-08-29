@@ -65,12 +65,12 @@ dependencies {
     annotationProcessor("com.github.bumptech.glide:compiler:4.16.0")
 
     // Paging Library
-    val pagingVersion = "3.3.0"
-    //noinspection UseTomlInstead
+    val pagingVersion = "3.3.1"
+    //noinspection GradleDependency,UseTomlInstead
     implementation("androidx.paging:paging-runtime:$pagingVersion")
 
     // RxJava3
-    //noinspection UseTomlInstead
+    //noinspection GradleDependency,GradleDependency,UseTomlInstead
     implementation("androidx.paging:paging-rxjava3:$pagingVersion")
     //noinspection UseTomlInstead
     implementation("com.squareup.retrofit2:adapter-rxjava3:2.11.0")
@@ -95,7 +95,7 @@ dependencies {
     val workVersion = "2.9.0"
 
     // (Java only)
-    //noinspection UseTomlInstead
+    //noinspection GradleDependency,UseTomlInstead
     implementation("androidx.work:work-runtime:$workVersion")
 
     // Navigation
@@ -108,8 +108,8 @@ dependencies {
     implementation("androidx.navigation:navigation-ui:$navVersion")
 
     // Firebase
-    //noinspection UseTomlInstead
-    implementation(platform("com.google.firebase:firebase-bom:33.1.1"))
+    //noinspection GradleDependency,UseTomlInstead
+    implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
     //noinspection UseTomlInstead
     implementation("com.google.firebase:firebase-analytics")
 
@@ -122,5 +122,15 @@ dependencies {
     // When using the BoM, you don't specify versions in Firebase library dependencies
     //noinspection UseTomlInstead
     implementation("com.google.firebase:firebase-firestore")
+
+    // Add the dependency for the Firebase Authentication library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    //noinspection UseTomlInstead
+    implementation("com.google.firebase:firebase-auth")
+
+    // Add the dependency for the Firebase Storage library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    //noinspection UseTomlInstead
+    implementation("com.google.firebase:firebase-storage")
 
 }

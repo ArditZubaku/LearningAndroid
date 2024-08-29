@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+    xmlns:tools="http://schemas.android.com/tools" >
 
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -16,7 +16,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.LearningAndroid"
         android:usesCleartextTraffic="true"
-        tools:targetApi="34">
+        tools:targetApi="34" >
+        <activity
+            android:name=".journal.activity.AddJournalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".journal.activity.JournalListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".journal.activity.JournalAppSignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".journal.JournalApp"
+            android:exported="false" />
         <activity
             android:name=".firestore.FirestoreApp"
             android:exported="false" />
@@ -118,7 +130,7 @@
             android:exported="false" />
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 

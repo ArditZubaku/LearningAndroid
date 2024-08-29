@@ -18,6 +18,7 @@ import com.example.learningandroid.firestore.FirestoreApp;
 import com.example.learningandroid.fragments.FragmentsApp;
 import com.example.learningandroid.frenchteacher.FrenchTeacherApp;
 import com.example.learningandroid.grocery.GroceryApp;
+import com.example.learningandroid.journal.JournalApp;
 import com.example.learningandroid.luckynumber.LuckyNumber;
 import com.example.learningandroid.movie.MovieApp;
 import com.example.learningandroid.navigation.NavigationApp;
@@ -148,6 +149,9 @@ public class MainActivity extends AppCompatActivity {
 
     Button goToFirestoreApp = findViewById(R.id.goToFirestoreApp);
     goToFirestoreApp.setOnClickListener(v -> startActivity(new Intent(this, FirestoreApp.class)));
+
+    Button goToJournalApp = findViewById(R.id.goToJournalApp);
+    goToJournalApp.setOnClickListener(v -> startActivity(new Intent(this, JournalApp.class)));
   }
 
   @Override
